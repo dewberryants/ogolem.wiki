@@ -2,5 +2,5 @@ This is where the sidebar goes
 
 ***
 
-[Main](home.md)
-[In Dir](test.md)
+[Main](Home.md)
+[In Dir](dir/test.md)
