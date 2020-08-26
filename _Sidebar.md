@@ -6,4 +6,4 @@ This is where the sidebar goes
 
 [In Dir](test)
 
-[In SubDir](hello)
+[In SubDir](dir/hello)
